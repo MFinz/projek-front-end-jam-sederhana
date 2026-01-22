@@ -1,0 +1,93 @@
+body
+{
+   background-color: #00B4D8;
+} 
+
+.waktu
+{
+   background-color: black;
+   border: 7px solid white;
+   margin: 5px;
+   padding: 1px;
+   border-radius: 25px;
+   color: white;
+   display: flex;
+   position: absolute;
+   justify-content: center;
+   align-items: center;
+	width: 515px;
+	height: 100px;
+   font-size: 60px;
+   font-weight: bold;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   text-align: center;
+   left: 30%;
+   top: 28%;
+}
+
+.tanggal
+{
+   background-color: black;
+   border: 7px solid white;
+   margin: 5px;
+   padding: 5px;
+   border-radius: 25px;
+   color: white;
+   display: flex;
+   position: absolute;
+   justify-content: center;
+   align-items: center;
+	width: 325px;
+	height: 100px;
+   font-size: 40px;
+   font-weight: bold;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   text-align: center;
+   left: 44%;
+   top: 45%;
+}
+
+.hari
+{
+   background-color: black;
+   border: 7px solid white;
+   margin: 5px;
+   padding: 5px;
+   border-radius: 25px;
+   color: white;
+   display: flex;
+   position: absolute;
+   justify-content: center;
+   align-items: center;
+	width: 150px;
+	height: 100px;
+   font-size: 40px;
+   font-weight: bold;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   text-align: center;
+   left: 30%;
+   top: 45%;
+}
+
+footer
+{
+   text-align: center;
+   padding: 10px;
+   background-color: #F3FFFF;
+   position: absolute;
+   bottom: 1%;
+   left: 50%;
+   transform: translate(-50%, -0%);
+   width: 175px;
+   height: 50px;
+   font-family: Arial;
+   font-weight: bolder;
+   border-radius: 25px;
+   border: 5px solid black;
+}
+
+.copykanan
+{
+   color: black;
+}
+
